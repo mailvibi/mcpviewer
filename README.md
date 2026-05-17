@@ -80,3 +80,4 @@ The async MCP work runs in a dedicated daemon thread; UI updates are marshaled b
 ## License
 
 See repository for license details.
+
